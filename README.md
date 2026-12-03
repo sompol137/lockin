@@ -12,7 +12,7 @@ $ lockin status
 ## Install
 
 ```sh
-brew install sompol13/tap/lockin
+brew install sompol137/tap/lockin
 ```
 
 Requires macOS (uses `osascript` for notifications) and zsh (preinstalled on macOS).
@@ -32,8 +32,8 @@ Only one session runs at a time. State is kept in `$TMPDIR/lockin.state`.
 
 1. Bump `VERSION` in `bin/lockin` and commit.
 2. `git tag vX.Y.Z && git push --tags && gh release create vX.Y.Z --generate-notes`
-3. In [sompol13/homebrew-tap](https://github.com/sompol13/homebrew-tap), update `url` and `sha256` in `Formula/lockin.rb`:
-   `curl -sL https://github.com/sompol13/lockin/archive/refs/tags/vX.Y.Z.tar.gz | shasum -a 256`
+3. In [sompol137/homebrew-tap](https://github.com/sompol137/homebrew-tap), update `url` and `sha256` in `Formula/lockin.rb`:
+   `curl -sL https://github.com/sompol137/lockin/archive/refs/tags/vX.Y.Z.tar.gz | shasum -a 256`
 4. `brew upgrade lockin`
 
 ## License
