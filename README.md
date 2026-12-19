@@ -28,6 +28,14 @@ Requires macOS (uses `osascript` for notifications) and zsh (preinstalled on mac
 
 Only one session runs at a time. State is kept in `$TMPDIR/lockin.state`.
 
+### Examples
+
+```sh
+lockin 25      # start a 25-minute session
+lockin status  # check how much time is left
+lockin stop    # end the session early
+```
+
 ## Releasing
 
 1. Bump `VERSION` in `bin/lockin` and commit.
